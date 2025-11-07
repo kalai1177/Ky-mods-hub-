@@ -1,0 +1,596 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Gruppo&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+
+
+*{
+    margin: 0%;
+    box-sizing: border-box;
+    padding: 0%;
+}
+
+main{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.up-arrow{
+    position: fixed;
+    bottom: 100px;
+    right: 50px;
+}
+.up-arrow i{
+    font-size: 50px;
+}
+.up-arrow i:hover{
+    color: coral;
+}
+
+body {
+    width: 100%;
+    height: auto; 
+}
+.navbar{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(226, 223, 223);
+    border-radius: 10px;
+    display: flex;
+    box-shadow: 0 5px 15px rgb(105, 105, 105) ;
+    position: fixed;
+}
+.nav-cont{
+    width: 500px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: yellowgreen; */
+    gap: 30px;
+}
+.logo-div{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+.logo{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+.nav-heading{
+    width: 350px;
+    /* background-color: tan; */
+    height: fit-content;
+    font-family: "Alfa Slab One", serif;
+    font-weight: 400;
+    font-style: normal;
+    /* color: rgb(251, 97, 97); */
+    color: transparent;
+    background: linear-gradient(to top right, red,orange);
+    background-clip: text;
+}
+.subnavbar{
+    width: 650px;
+    height: 100px;
+    /* background-color: yellowgreen; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+.subnavbar a{
+    text-decoration: none;
+    color: black;
+    font-family: "Gruppo", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+}
+.navbar a:hover{
+    color: goldenrod;
+    text-decoration: underline;
+    /* transition: 0.5s; */
+}
+.nav-icons i:hover{
+    font-size: 17px;
+    color: coral;
+    transition: 0.3s;
+    transform: scale(0.5s);
+}
+.nav-icons i .cart:hover{
+    color: coral;
+}
+
+.nav-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    gap: 30px;
+    /* background-color:yellowgreen ; */
+    font-size: large;
+    cursor: pointer;
+    position: relative;
+}
+.nav-icons .cart-item-count{
+    position: absolute;
+    top: 33px;
+    right: 35px;
+    width: 17px;
+    height: 17px;
+    background-color: coral;
+    border-radius: 50%;
+    font-size: 10px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+}
+
+.inputcheck-1{
+    display: none;
+}
+.inputcheck-2{
+    display: none;  
+}
+
+
+
+/*********second home pge **************/
+
+.second-h-pg{
+    width: 100%;
+    height: auto;
+    /* background-color: silver; */
+    display: flex;   
+    gap: 28px;
+    padding: 10px;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.s-h-p{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    gap: 30px;
+}
+.s-h-p-2{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.s-h-heading{
+    width: 100%;
+    height: 60px;
+    /* background-color: coral; */
+    margin: 30px  0 30px ;
+    text-align: center;
+}
+.s-h-heading h1{
+    font-size: 50px;
+    font-family: "Kalam", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-decoration: underline;
+    color: coral;
+}
+.s-h-box{
+    width: 23%;
+    height: 400px;
+    background-color: whitesmoke;
+    border-radius: 5%;
+    box-shadow: 5px 5px 5px rgb(109, 108, 108);
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    text-align: center;
+    gap: 30px;
+        /*  */
+}
+.s-h-box:hover{
+    box-shadow: 0px 0px 10px 2px black;
+}
+.s-h-img-div{
+    width: 100%;
+    height: 200px;
+}
+.s-h-box-imgs{
+    width: 90%;
+    height: 100%;
+    margin-top: 10px;
+}
+.s-h-para-div{
+    width: 100%;
+    height: fit-content;
+}
+.s-h-para-div h3{
+    font-size: 25px;
+    font-family: 'Courier New', Courier, monospace;
+    color: coral;
+        margin-top: 15px;
+}
+.s-h-para-div p{
+    font-size: 15px;
+}
+.s-h-price-div{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.s-h-price-div i{
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.s-h-price-div h4{
+    font-size: 20px;
+    color: rgb(88, 84, 84);
+}
+
+
+.s-h-paginatio-div{
+    width: 160px;
+    height: 40px;
+    margin-bottom: 20px;
+}
+
+.pagination a{
+    color: black;
+}
+.pagination a:hover{
+    background-color: coral;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/***************footer ************************/
+
+footer{
+    width: 100%;
+    height: 350px;
+    background-color: rgb(160, 160, 160);
+    flex-shrink: 0;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-evenly;
+    /* gap: 30px; */
+}
+.box1{
+    width: 30%;
+    height: 100%;
+    /* background-color: tomato; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.ft-heading-div{
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.ft-heading-div img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+.ft-heading-div h2{
+    text-align: center;
+    font-size: 30px;
+    font-family: "Alfa Slab One", serif;
+    font-weight: 400;
+    font-style: normal;
+    /* color: rgb(251, 97, 97); */
+    color: transparent;
+    background: linear-gradient(to top right, red,orange);
+    background-clip: text;
+}
+.ft-follow-div{
+    width: 100%;
+    height: fit-content;
+    text-align: center;
+}
+.ft-follow-div h3{
+    font-family: "Kalam", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+    color: rgb(255, 0, 93);
+}
+.foot-icons{
+    display: flex;
+    gap: 20px;
+    font-size: 25px;
+}
+.foot-icons i{
+    font-size: 30px;
+}
+.ft-head-div{
+    width: 100%;
+    height: fit-content;
+}
+.ft-head-div h3{
+    font-size: 27px;
+    text-align: center;
+    font-family: "Kalam", cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(255, 0, 93);
+
+}
+.foot-addres{
+    width: 100%;
+    height: fit-content;
+}
+.foot-para-head{
+    display: flex;
+    gap: 30px;
+    line-height: 30px;
+}
+.foot-para-head p i{
+    font-size: 18px
+}
+.foot-para-head p{
+    font-size: 18px;
+}
+.map{
+    width: 90%;
+    height: 200px;
+    margin: 15px;
+}
+.gmap{
+    width: 100%;
+    height: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (min-width: 300px) and (max-width: 580px){
+
+body{
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+}
+main{
+    width: 95%;
+    height: fit-content;
+    flex-direction: column;
+    margin: 10px;
+}
+.navbar{
+    width: 100%;
+    height: 60px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    /* position: fixed;
+    margin-right: 10px; */
+    /* flex-direction: column; */
+    /* display: flex; */
+}
+.nav-cont{
+    width: 170px;
+    height: fit-content;
+    gap: 10px;
+}
+.logo-div{
+    width: 40px;
+    height: 50px;
+}
+.logo{
+    width: 100%;
+    height: fit-content;
+}
+.nav-heading{
+    width: 100%;
+    height: fit-content;
+}
+.nav-heading h1{
+    font-size: 17px;
+}
+.nav-icons{
+    width: 80px;
+    height: 60px;
+    gap: 10px;
+    /* flex-direction: column; */
+    /* display: flex;
+    justify-content: center; */
+}
+.subnavbar{
+    position: absolute;
+    width: 100%;
+    height: 400px;
+    flex-direction: column;
+    top: 60px;
+    left: -110%;
+    background-color: wheat;
+}
+.inputcheck-2{
+    display: block;
+    margin: 10px;
+    font-size: 20px;
+    /* margin-top: 17px; */
+}
+.inputcheck-1:checked ~ .subnavbar{
+    left: 0%;
+}
+
+
+/* *****Second home */
+
+.second-h-pg{
+    width: 100%;
+    height: fit-content;
+    flex-direction: column;
+    gap: 30px;
+}
+.s-h-p{
+    width: 100%;
+    flex-direction: column;
+}
+.s-h-box{
+    width: 100%;
+    height: fit-content;
+    flex-direction: column;
+    gap: 10px;
+}
+.s-h-para-div h3{
+    font-size: 30px;
+}
+.s-h-but-div button{
+    width: 90px;
+    height: 30px;
+}
+.s-h-p-2{
+    width: 100%;
+    height: fit-content;
+    margin-top: 25px;
+    /* flex-direction: column; */
+}
+/* .s-h-shop-but-div{
+    width: 100%;
+    height: fit-content;
+} */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*************footer ************************/
+
+footer{
+    width: 100%;
+    height: fit-content;
+    flex-direction: column;
+    /* display: flex; */
+}
+.box1{
+    width: 100%;
+    height: fit-content;
+    flex-direction: column;
+}
+.ft-heading-div{
+    width: 100%;
+    height: fit-content;
+    flex-direction: column;
+    /* display: flex; */
+}
+.ft-heading-div img{
+    /* width: 100%; */
+    height: fit-content; 
+}
+.ft-heading-div h2{
+    width: 100%;
+    height: fit-content;
+    
+}
+.box1 two{
+    width: 90%;
+    height: fit-content;
+    flex-direction: column;
+    padding: 15px;
+    margin: 15px;
+}
+.box1 three{
+    width: 100%;
+    height: fit-content;
+    flex-direction: column;
+}
+
+
+
+
+}
